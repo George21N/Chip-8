@@ -1,3 +1,8 @@
+# CHIP-8
+
+![CHIP-8 emulator running Tictac](screenshots/Tictac.png)
+
+
 # Info about the project
 This is an emulator of CHIP-8 made in C and using the SDL2 graphics library. This project replicates the 
 virtual machine's architecture and also handles the execution of programs written for the system.
