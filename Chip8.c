@@ -476,10 +476,8 @@ void drawGraphics(Chip8* chip8 ,unsigned char Vx , unsigned char Vy , unsigned c
 }
 
 void updateScreen(SDL_Renderer *renderer, SDL_Texture *texture, uint32_t *sdl_buffer){
-    // 1. Copy your CHIP-8 64x32 pixel array into the SDL texture
     SDL_UpdateTexture(texture, NULL, sdl_buffer, 64 * sizeof(uint32_t));
 
-    // 2. Clear the screen, draw the texture, and present it
     SDL_RenderClear(renderer);
     SDL_RenderCopy(renderer, texture, NULL, NULL);
     SDL_RenderPresent(renderer);
